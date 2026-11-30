@@ -29,6 +29,7 @@ on:
       - 'tests/seo.test.mjs'
       - 'controls.js'
       - 'assets/**'
+      - 'projects/mohamed-marwa-wedding/**'
       - 'data/projects.json'
       - 'data/site-controls.json'
       - 'tools/**'
