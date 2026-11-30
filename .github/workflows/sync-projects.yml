@@ -10,6 +10,8 @@ on:
       - 'data/known-projects.json'
       - 'tests/provider-sync.test.mjs'
       - 'tests/controls.test.mjs'
+      - 'tests/import-browser-export.test.mjs'
+      - 'tests/sync-behance.test.mjs'
       - '.github/workflows/sync-projects.yml'
   schedule:
     - cron: '17 1,7,13,19 * * *' # UTC: every six hours; ~120 profile requests/month
@@ -31,8 +33,9 @@ jobs:
         with:
           node-version: '22'
           package-manager-cache: false
-      - name: Validate the catalog importer (no API credits used)
-        run: node --test tests/*.test.mjs
+      - name: Validate catalog import and owner preferences (no API credits used)
+        # Full website/SEO tests belong to deploy-pages, which prepares generated assets first.
+        run: node --test tests/provider-sync.test.mjs tests/controls.test.mjs tests/import-browser-export.test.mjs tests/sync-behance.test.mjs
       - name: Import complete public Behance projects via JSON provider
         env:
           SCRAPPA_API_KEY: ${{ secrets.SCRAPPA_API_KEY }}
