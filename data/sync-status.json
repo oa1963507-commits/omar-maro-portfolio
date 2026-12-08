@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T09:51:52.942Z",
+  "checked_at": "2026-12-08T02:59:11.642Z",
   "provider": "scrappa-free-with-owner-public-links",
   "profile": "oa19635079ead",
   "primary_projects": 12,
@@ -20,9 +20,9 @@
   "expected_minimum_from_owner": 28,
   "missing_from_minimum": 0,
   "discovery_incomplete": false,
-  "requests_attempted": 29,
-  "imported": 26,
-  "skipped": 1,
+  "requests_attempted": 30,
+  "imported": 27,
+  "skipped": 0,
   "failed": 2,
   "with_modules": 29,
   "browser_public_gallery_projects": 28,
@@ -30,7 +30,7 @@
   "projects": [
     {
       "id": "behance-259212985",
-      "status": "cached",
+      "status": "imported",
       "module_count": 8,
       "image_count": 8
     },
@@ -55,7 +55,7 @@
     {
       "id": "behance-254950791",
       "status": "unavailable",
-      "retry_at": "2026-12-21T09:51:52.942Z",
+      "retry_at": "2026-12-22T02:59:11.642Z",
       "error": "ID-only: Provider project has no modules array; media_fields=id; with slug: Provider project has no modules array; media_fields=id",
       "module_count": 5,
       "image_count": 5
@@ -63,7 +63,7 @@
     {
       "id": "behance-254950629",
       "status": "unavailable",
-      "retry_at": "2026-12-21T09:51:52.942Z",
+      "retry_at": "2026-12-22T02:59:11.642Z",
       "error": "ID-only: Provider project has no modules array; media_fields=id; with slug: Provider project has no modules array; media_fields=id",
       "module_count": 7,
       "image_count": 7
