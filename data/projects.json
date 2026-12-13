@@ -40,7 +40,7 @@
     ],
     "full_project_synced": true,
     "image_quality": "browser-visible-module-cdn",
-    "provider_checked_at": "2026-12-12T10:08:01.718Z",
+    "provider_checked_at": "2026-12-13T05:14:27.606Z",
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
@@ -71,7 +71,7 @@
     ],
     "full_project_synced": true,
     "image_quality": "browser-visible-module-cdn",
-    "provider_checked_at": "2026-12-12T10:08:01.718Z",
+    "provider_checked_at": "2026-12-13T05:14:27.606Z",
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
@@ -121,8 +121,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-254950791",
@@ -170,8 +170,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "full_project_synced": false,
-    "provider_retry_at": "2026-12-26T10:08:01.718Z",
-    "provider_last_error": "ID-only: Provider project has no modules array; media_fields=id; with slug: Provider project has no modules array; media_fields=id"
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-254950629",
@@ -229,8 +229,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "full_project_synced": false,
-    "provider_retry_at": "2026-12-26T10:08:01.718Z",
-    "provider_last_error": "ID-only: Provider project has no modules array; media_fields=id; with slug: Provider project has no modules array; media_fields=id"
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-254950265",
@@ -304,8 +304,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-248355233",
@@ -345,8 +345,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-246374445",
@@ -381,8 +381,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-246373273",
@@ -427,8 +427,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-239948007",
@@ -458,8 +458,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-239434969",
@@ -559,8 +559,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-230910139",
@@ -610,8 +610,8 @@
     "browser_public_scan": true,
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "title_source": "behance",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-230185763",
@@ -761,8 +761,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-230756783",
@@ -832,8 +832,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-230558910",
@@ -903,8 +903,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-230308711",
@@ -964,8 +964,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229727361",
@@ -1045,8 +1045,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229118811",
@@ -1121,8 +1121,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-226842327",
@@ -1197,8 +1197,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229201679",
@@ -1263,8 +1263,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229169997",
@@ -1304,8 +1304,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229169841",
@@ -1350,8 +1350,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229114233",
@@ -1386,8 +1386,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229113721",
@@ -1432,8 +1432,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-229112765",
@@ -1473,8 +1473,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-162581937",
@@ -1534,8 +1534,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-160746221",
@@ -1600,8 +1600,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-124761559",
@@ -1656,8 +1656,8 @@
     "browser_checked_at": "2026-10-29T00:00:00.000Z",
     "image_quality": "browser-visible-module-cdn",
     "provider_checked_at": "2026-12-12T10:08:01.718Z",
-    "provider_retry_at": null,
-    "provider_last_error": null
+    "provider_retry_at": "2026-12-27T05:14:27.606Z",
+    "provider_last_error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403"
   },
   {
     "id": "behance-259212985",

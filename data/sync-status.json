@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T10:08:01.718Z",
+  "checked_at": "2026-12-13T05:14:27.606Z",
   "provider": "scrappa-free-with-owner-public-links",
   "profile": "oa19635079ead",
   "primary_projects": 12,
@@ -21,9 +21,9 @@
   "missing_from_minimum": 0,
   "discovery_incomplete": false,
   "requests_attempted": 29,
-  "imported": 26,
+  "imported": 2,
   "skipped": 1,
-  "failed": 2,
+  "failed": 26,
   "with_modules": 29,
   "browser_public_gallery_projects": 28,
   "browser_public_gallery_images": 183,
@@ -48,161 +48,209 @@
     },
     {
       "id": "behance-254950911",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 4,
       "image_count": 4
     },
     {
       "id": "behance-254950791",
       "status": "unavailable",
-      "retry_at": "2026-12-26T10:08:01.718Z",
-      "error": "ID-only: Provider project has no modules array; media_fields=id; with slug: Provider project has no modules array; media_fields=id",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 5,
       "image_count": 5
     },
     {
       "id": "behance-254950629",
       "status": "unavailable",
-      "retry_at": "2026-12-26T10:08:01.718Z",
-      "error": "ID-only: Provider project has no modules array; media_fields=id; with slug: Provider project has no modules array; media_fields=id",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 7,
       "image_count": 7
     },
     {
       "id": "behance-254950265",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 10,
       "image_count": 9
     },
     {
       "id": "behance-248355233",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 3,
       "image_count": 3
     },
     {
       "id": "behance-246374445",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 2,
       "image_count": 2
     },
     {
       "id": "behance-246373273",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 4,
       "image_count": 4
     },
     {
       "id": "behance-239948007",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 1,
       "image_count": 1
     },
     {
       "id": "behance-239434969",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 15,
       "image_count": 15
     },
     {
       "id": "behance-230910139",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 5,
       "image_count": 5
     },
     {
       "id": "behance-230185763",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 25,
       "image_count": 25
     },
     {
       "id": "behance-230756783",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 9,
       "image_count": 9
     },
     {
       "id": "behance-230558910",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 9,
       "image_count": 9
     },
     {
       "id": "behance-230308711",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 7,
       "image_count": 7
     },
     {
       "id": "behance-229727361",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 11,
       "image_count": 11
     },
     {
       "id": "behance-229118811",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 10,
       "image_count": 10
     },
     {
       "id": "behance-226842327",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 10,
       "image_count": 10
     },
     {
       "id": "behance-229201679",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 8,
       "image_count": 8
     },
     {
       "id": "behance-229169997",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 3,
       "image_count": 3
     },
     {
       "id": "behance-229169841",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 4,
       "image_count": 4
     },
     {
       "id": "behance-229114233",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 2,
       "image_count": 2
     },
     {
       "id": "behance-229113721",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 4,
       "image_count": 4
     },
     {
       "id": "behance-229112765",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 3,
       "image_count": 3
     },
     {
       "id": "behance-162581937",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 7,
       "image_count": 7
     },
     {
       "id": "behance-160746221",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 8,
       "image_count": 8
     },
     {
       "id": "behance-124761559",
-      "status": "imported",
+      "status": "unavailable",
+      "retry_at": "2026-12-27T05:14:27.606Z",
+      "error": "ID-only: Provider HTTP 403; with slug: Provider HTTP 403",
       "module_count": 6,
       "image_count": 6
     }
