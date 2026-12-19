@@ -15,6 +15,10 @@
 <header class="top"><a class="wordmark" href="../#work"><span class="mark"><img src="../assets/omar-mark.png" width="40" height="40" alt="شعار عمر مارو"></span><span>OMAR MARO <small>PORTFOLIO MANAGER</small></span></a><a class="subtle" href="../#work">← الرجوع للموقع</a></header>
 <main>
 <section class="intro"><p class="eyebrow">PROJECT CONTROL CENTER</p><h1>إدارة <span>الموقع والمشاريع.</span></h1><p>رتّب أعمالك بالطريقة اللي تعجبك، أخفِ أو احذف أي مشروع من الموقع، وأضف أعمال جديدة مباشرة من لوحة التحكم.</p></section>
+<section class="panel" id="behance-sync"><h2>مزامنة مشاريع Behance</h2>
+<p>بعد نشر مشروع عام، ابدأ فحص البروفايل من هنا. تظهر الأعمال الجديدة بعد اكتمال الاستيراد والنشر.</p>
+<a class="simple-link" href="https://github.com/oa1963507-commits/omar-maro-portfolio/actions/workflows/sync-projects.yml" target="_blank" rel="noopener noreferrer">تشغيل المزامنة من GitHub ↗</a>
+<p class="hint">من GitHub اضغط Run workflow على فرع main. ولو داخل لوحة الإدارة بمفتاح فيه صلاحية Actions للكتابة، استخدم زر المزامنة المباشر.</p></section>
 <section class="panel" id="loginPanel" aria-labelledby="connectTitle">
  <div class="panel-heading"><div><h2 id="connectTitle">اتصال آمن بحساب GitHub</h2><p>التعديل متاح لصاحب المستودع فقط. استخدم مفتاحًا محدود الصلاحيات لهذا الموقع.</p></div><span class="lock">🔒</span></div>
  <form id="loginForm"><label for="adminToken">GitHub Fine-grained Personal Access Token</label><div class="connect-row"><input id="adminToken" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_..." required><button class="primary" id="connectBtn" type="submit">دخول الإدارة</button></div></form>
@@ -23,6 +27,7 @@
 </section>
 <section id="editor" hidden>
  <div class="toolbar panel"><div><span class="success-dot"></span><b>متصل بحسابك</b> <span id="accountName" class="muted"></span><p class="hint">التعديلات مش هتظهر للزوار إلا لما تضغط «نشر التعديلات».</p></div><div class="toolbar-actions"><a class="outline" href="../#work" target="_blank" rel="noopener noreferrer">معاينة الموقع ↗</a><a class="outline" href="../?intro=1" target="_blank" rel="noopener noreferrer">معاينة الانترو ↗</a><button type="button" class="outline" id="backupBtn">تنزيل نسخة إعدادات</button><button type="button" class="outline" id="disconnect">تسجيل خروج</button><button type="button" class="primary" id="publishBtn">نشر التعديلات</button></div></div>
+<section class="panel"><button type="button" class="primary" id="syncBehance">مزامنة Behance الآن</button><p id="syncStatus" role="status"></p></section>
 <nav class="cms-tabs" aria-label="أقسام الإدارة"><button type="button" id="cms-tab-projects" class="active" aria-selected="true">إدارة المشاريع</button><button type="button" id="cms-tab-site" aria-selected="false">إدارة الموقع بالكامل</button></nav>
 <div id="project-management-panel">
  <div class="stats"><article><small>جميع المشاريع</small><b id="countAll">—</b></article><article><small>الظاهرة</small><b id="countVisible">—</b></article><article><small>المخفية</small><b id="countHidden">—</b></article><article><small>المحذوفة من الموقع</small><b id="countExcluded">—</b></article></div>
@@ -119,5 +124,5 @@
  <label>صورة غلاف من الجهاز (اختياري)<input name="coverFile" id="coverFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label>
  <p class="hint">رفع الصور يحتاج مفتاح GitHub اللي دخلته. الملفات بتترفع لمستودع الموقع مباشرة، ومش لأي خدمة خارجية.</p></div></div>
  <div class="dialog-actions"><button class="outline" type="button" id="cancelForm">إلغاء</button><button class="primary" type="submit" id="saveProject">حفظ المشروع في اللوحة</button></div></form></dialog>
-<script src="../site-cms.js?v=client-stories-20261102"></script><script src="../controls.js?v=testimonials-20261102"></script><script src="manage-projects.js?v=testimonials-20261102" defer></script>
+<script src="../site-cms.js?v=client-stories-20261102"></script><script src="../controls.js?v=testimonials-20261102"></script><script src="manage-projects.js?v=behance-sync-1" defer></script>
 </body></html>
