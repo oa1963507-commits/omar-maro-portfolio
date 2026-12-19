@@ -434,6 +434,31 @@ async function publish(){if(busy)return;if(!dirty){inform('مفيش تغييرا
   sha=out.content.sha;settings=clean;dirty=false;render();renderTestimonialAdmin();inform('تم نشر التغييرات على GitHub ✅ هتظهر على الموقع بعد اكتمال نشر GitHub Pages.');
  }catch(err){inform('تعذّر نشر التعديلات: '+err.message,true);}finally{lock(false);}
 }
+const syncButton = $('syncBehance');
+if (syncButton) {
+  syncButton.addEventListener('click', async () => {
+    if (!token || syncButton.disabled) return;
+    syncButton.disabled = true;
+    try {
+      const response = await fetch(API + '/actions/workflows/sync-projects.yml/dispatches', {
+        method: 'POST',
+        headers: {...apiHeaders(), 'Content-Type': 'application/json'},
+        body: JSON.stringify({ref: BRANCH})
+      });
+      if (!response.ok) {
+        const hint = response.status === 403 || response.status === 404
+          ? 'استخدم رابط تشغيل المزامنة من GitHub، ثم اضغط Run workflow. أو فعّل Actions: write لمفتاح الإدارة.'
+          : 'تعذّر تأكيد الطلب. راجع سجل التشغيل على GitHub قبل إعادة المحاولة.';
+        throw Error(hint);
+      }
+      $('syncStatus').textContent = 'بدأ طلب المزامنة. تابع سجل التشغيل من الرابط، ثم افتح المعرض بعد اكتمال النشر.';
+    } catch (error) {
+      $('syncStatus').textContent = error.message;
+    } finally {
+      syncButton.disabled = false;
+    }
+  });
+}
 $('publishBtn').addEventListener('click',publish);
 $('backupBtn').addEventListener('click',()=>{
   if(!token||!catalog.length){inform('ادخل لوحة الإدارة الأول',true);return;}
