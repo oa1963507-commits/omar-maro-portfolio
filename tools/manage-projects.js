@@ -434,6 +434,84 @@ async function publish(){if(busy)return;if(!dirty){inform('مفيش تغييرا
   sha=out.content.sha;settings=clean;dirty=false;render();renderTestimonialAdmin();inform('تم نشر التغييرات على GitHub ✅ هتظهر على الموقع بعد اكتمال نشر GitHub Pages.');
  }catch(err){inform('تعذّر نشر التعديلات: '+err.message,true);}finally{lock(false);}
 }
+
+// Transfer only public gallery metadata. The GitHub credential stays on the manager's origin.
+function collectOpenGallery(managerURL) {
+  const match = location.pathname.match(/^\/gallery\/(\d+)(?:\/|$)/);
+  if (!['www.behance.net','behance.net'].includes(location.hostname) || !match) {
+    alert('افتح صفحة المشروع المنشور على Behance الأول.');
+    return;
+  }
+  const images = Array.from(document.images, image => image.currentSrc || image.src)
+    .filter(src => /^https:\/\/[^/]*behance\.net\/project_modules\//.test(src));
+  const gallery = {
+    url: location.origin + location.pathname,
+    title: document.title.replace(/\s*(?:::|\||–|-)\s*Behance.*$/i, '').trim(),
+    cover: document.querySelector('meta[property="og:image"]')?.content || images[0],
+    images: [...new Set(images)]
+  };
+  if (!gallery.images.length) {
+    alert('لسه مفيش صور ظاهرة. انزل لآخر المشروع وبعد تحميل الصور اضغط تاني.');
+    return;
+  }
+  window.open(managerURL + '#gallery=' + encodeURIComponent(JSON.stringify(gallery)), '_blank', 'noopener,noreferrer');
+}
+const galleryTool = $('galleryTool');
+if (galleryTool) {
+  const managerURL = new URL(location.pathname, location.origin).href;
+  galleryTool.href = 'javascript:(' + collectOpenGallery.toString() + ')(' + JSON.stringify(managerURL) + ');void 0';
+  galleryTool.addEventListener('click', event => {
+    event.preventDefault();
+    inform('اسحب الزر لشريط المفضلة، وبعدها اضغطه من صفحة مشروع Behance.');
+  });
+}
+function publicImage(raw) {
+  try {
+    const u = new URL(raw);
+    return u.protocol === 'https:' && !u.username && !u.password && /(^|\.)behance\.net$/.test(u.hostname)
+      && /^\/(project_modules|projects)\//.test(u.pathname) ? u.href : '';
+  } catch { return ''; }
+}
+if ($('galleryPreview') && location.hash.startsWith('#gallery=')) {
+  try {
+    const input = JSON.parse(decodeURIComponent(location.hash.slice(9)));
+    const source = new URL(input.url);
+    const match = source.pathname.match(/^\/gallery\/(\d{3,18})(?:\/|$)/);
+    if (source.protocol !== 'https:' || !['www.behance.net','behance.net'].includes(source.hostname) || !match) throw Error();
+    const images = [...new Set(input.images.map(publicImage).filter(Boolean))];
+    const title = String(input.title || '').trim().slice(0,180);
+    if (!title || !images.length) throw Error();
+    const id = 'behance-' + match[1];
+    const preview = $('galleryPreview');
+    preview.hidden = false;
+    $('gallerySummary').textContent = title + ' — ' + images.length + ' صورة. راجع العدد قبل النشر.';
+    $('galleryPublish').addEventListener('click', async () => {
+      if (!token) { inform('سجّل دخول الإدارة في الصفحة دي الأول.', true); return; }
+      if (busy) return;
+      lock(true);
+      try {
+        const remote = await readRepoFile('data/projects.json');
+        if (remote.value.some(project => project.id === id)) {
+          inform('المشروع موجود بالفعل في البورتفوليو.'); return;
+        }
+        const category = $('galleryCategory').value;
+        const project = {id, behance_id:match[1], title, category, category_label:mediaCategories[category],
+          source:'behance', url:'https://www.behance.net'+source.pathname, cover:publicImage(input.cover)||images[0],
+          images, modules:images.map(url=>({type:'image',url})), browser_public_scan:true,
+          browser_checked_at:new Date().toISOString()};
+        const next = [project, ...remote.value];
+        await api('/contents/data/projects.json', {method:'PUT', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({branch:BRANCH, sha:remote.sha, message:'Import public Behance gallery '+match[1],
+            content:textToBase64(JSON.stringify(next,null,2)+'\n')})});
+        catalog = next; render();
+        $('galleryPublish').disabled = true;
+        $('gallerySummary').textContent = 'اتحفظ المشروع. هيظهر للزوار بعد ما Cloudflare يكمّل النشر.';
+        history.replaceState(null,'',location.pathname);
+      } catch(error) { inform(error.message,true); } finally { lock(false); }
+    });
+  } catch { inform('تعذّر قراءة بيانات المشروع. افتح المشروع على Behance وحاول من المفضلة تاني.',true); }
+}
+
 const syncButton = $('syncBehance');
 if (syncButton) {
   syncButton.addEventListener('click', async () => {
