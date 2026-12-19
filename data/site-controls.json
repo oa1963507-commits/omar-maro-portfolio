@@ -29,16 +29,38 @@
     "behance-229112765",
     "behance-162581937",
     "behance-160746221",
-    "behance-124761559"
+    "behance-124761559",
+    "behance-259212985"
   ],
   "hidden": [],
   "excluded": [
     "omar-maro-identity",
     "behance-229201617",
-    "behance-124761559"
+    "behance-124761559",
+    "behance-229727361",
+    "behance-230558910",
+    "behance-254950791",
+    "behance-229114233",
+    "behance-229113721",
+    "behance-229112765",
+    "behance-160746221",
+    "behance-162581937",
+    "behance-229169997"
   ],
   "overrides": {},
   "customProjects": [],
   "featured": [],
-  "caseStudies": {}
+  "caseStudies": {},
+  "testimonials": [],
+  "siteContent": {
+    "text": {},
+    "attrs": {},
+    "buttons": [],
+    "theme": {},
+    "hiddenSections": [],
+    "seo": {},
+    "visual": {
+      "effects": "on"
+    }
+  }
 }
