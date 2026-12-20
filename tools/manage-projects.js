@@ -472,6 +472,27 @@ function publicImage(raw) {
       && /^\/(project_modules|projects)\//.test(u.pathname) ? u.href : '';
   } catch { return ''; }
 }
+function addGalleryImages(project, incoming) {
+  // Behance serves the same asset at several resolutions and formats.
+  const key = url => String(url).split(/[?#]/)[0].replace(/^https:\/\/[^/]+\.behance\.net\/project_modules\/[^/]+\//, '');
+  const oldImages = project.images || [];
+  const modules = project.modules?.length ? [...project.modules] : oldImages.map(url => ({type:'image', url}));
+  const images = [...oldImages];
+  const known = new Set([...images, ...modules.filter(m => m.type === 'image').map(m => m.url)].map(key));
+  let added = 0;
+  for (let i = incoming.length - 1; i >= 0; i--) {
+    const url = incoming[i];
+    if (known.has(key(url))) continue;
+    const following = incoming.slice(i + 1).map(key);
+    const imageIndex = images.findIndex(item => following.includes(key(item)));
+    const moduleIndex = modules.findIndex(item => item.type === 'image' && following.includes(key(item.url)));
+    images.splice(imageIndex < 0 ? images.length : imageIndex, 0, url);
+    modules.splice(moduleIndex < 0 ? modules.length : moduleIndex, 0, {type:'image', url});
+    known.add(key(url));
+    added++;
+  }
+  return {added, project:{...project, images, modules, browser_public_scan:true, browser_checked_at:new Date().toISOString()}};
+}
 if ($('galleryPreview') && location.hash.startsWith('#gallery=')) {
   try {
     const input = JSON.parse(decodeURIComponent(location.hash.slice(9)));
@@ -491,21 +512,23 @@ if ($('galleryPreview') && location.hash.startsWith('#gallery=')) {
       lock(true);
       try {
         const remote = await readRepoFile('data/projects.json');
-        if (remote.value.some(project => project.id === id)) {
-          inform('المشروع موجود بالفعل في البورتفوليو.'); return;
-        }
+        const existing = remote.value.find(item => item.id === id);
         const category = $('galleryCategory').value;
         const project = {id, behance_id:match[1], title, category, category_label:mediaCategories[category],
           source:'behance', url:'https://www.behance.net'+source.pathname, cover:publicImage(input.cover)||images[0],
           images, modules:images.map(url=>({type:'image',url})), browser_public_scan:true,
           browser_checked_at:new Date().toISOString()};
-        const next = [project, ...remote.value];
+        const update = existing && addGalleryImages(existing, images);
+        if (update && !update.added) {
+          inform('كل الصور اللي اتحمّلت من صفحة Behance موجودة بالفعل.'); return;
+        }
+        const next = existing ? remote.value.map(item => item.id === id ? update.project : item) : [project, ...remote.value];
         await api('/contents/data/projects.json', {method:'PUT', headers:{'Content-Type':'application/json'},
           body:JSON.stringify({branch:BRANCH, sha:remote.sha, message:'Import public Behance gallery '+match[1],
             content:textToBase64(JSON.stringify(next,null,2)+'\n')})});
         catalog = next; render();
         $('galleryPublish').disabled = true;
-        $('gallerySummary').textContent = 'اتحفظ المشروع. هيظهر للزوار بعد ما Cloudflare يكمّل النشر.';
+        $('gallerySummary').textContent = (update ? 'تمت إضافة صور جديدة: ' + update.added + '. ' : 'اتحفظ المشروع. ') + 'هيظهر للزوار بعد ما Cloudflare يكمّل النشر.';
         history.replaceState(null,'',location.pathname);
       } catch(error) { inform(error.message,true); } finally { lock(false); }
     });
