@@ -16,8 +16,8 @@
 <main>
 <section class="intro"><p class="eyebrow">PROJECT CONTROL CENTER</p><h1>إدارة <span>الموقع والمشاريع.</span></h1><p>رتّب أعمالك بالطريقة اللي تعجبك، أخفِ أو احذف أي مشروع من الموقع، وأضف أعمال جديدة مباشرة من لوحة التحكم.</p></section>
 <section class="panel" id="behance-sync"><h2>مزامنة مشاريع Behance</h2>
-<h3>نشر المشروع المفتوح بصوره</h3><p>اسحب «انشر على موقعي» لشريط المفضلة مرة واحدة. بعد نشر مشروع على Behance، افتحه وانزل لآخره لتحميل الصور واضغط المفضلة. هتفتح لوحة الإدارة لمراجعة الصور ونشرها.</p><a class="primary" id="galleryTool" draggable="true">انشر على موقعي</a>
-<div id="galleryPreview" hidden><p id="gallerySummary" role="status"></p><label for="galleryCategory">تصنيف المشروع</label><select id="galleryCategory"><option value="branding">هوية بصرية</option><option value="social">سوشيال ميديا</option><option value="covers">أغلفة كتب</option><option value="print">مطبوعات وتغليف</option><option value="ai">تصميمات AI</option></select><button type="button" class="primary" id="galleryPublish">نشر المشروع بصوره</button></div><p>بعد نشر مشروع عام، ابدأ فحص البروفايل من هنا. تظهر الأعمال الجديدة بعد اكتمال الاستيراد والنشر.</p>
+<h3>نشر المشروع المفتوح بصوره</h3><p>اسحب «انشر على موقعي» لشريط المفضلة مرة واحدة. بعد نشر مشروع أو إضافة صور ليه على Behance، افتحه وانزل لآخره لتحميل الصور واضغط المفضلة. هتفتح لوحة الإدارة لمراجعة الصور ونشرها.</p><a class="primary" id="galleryTool" draggable="true">انشر على موقعي</a>
+<div id="galleryPreview" hidden><p id="gallerySummary" role="status"></p><label for="galleryCategory">التصنيف للمشروع الجديد فقط</label><select id="galleryCategory"><option value="branding">هوية بصرية</option><option value="social">سوشيال ميديا</option><option value="covers">أغلفة كتب</option><option value="print">مطبوعات وتغليف</option><option value="ai">تصميمات AI</option></select><button type="button" class="primary" id="galleryPublish">نشر أو تحديث صور المشروع</button></div><p>بعد نشر مشروع عام، ابدأ فحص البروفايل من هنا. تظهر الأعمال الجديدة بعد اكتمال الاستيراد والنشر.</p>
 <a class="simple-link" href="https://github.com/oa1963507-commits/omar-maro-portfolio/actions/workflows/sync-projects.yml" target="_blank" rel="noopener noreferrer">تشغيل المزامنة من GitHub ↗</a>
 <p class="hint">من GitHub اضغط Run workflow على فرع main. ولو داخل لوحة الإدارة بمفتاح فيه صلاحية Actions للكتابة، استخدم زر المزامنة المباشر.</p></section>
 <section class="panel" id="loginPanel" aria-labelledby="connectTitle">
@@ -125,5 +125,5 @@
  <label>صورة غلاف من الجهاز (اختياري)<input name="coverFile" id="coverFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label>
  <p class="hint">رفع الصور يحتاج مفتاح GitHub اللي دخلته. الملفات بتترفع لمستودع الموقع مباشرة، ومش لأي خدمة خارجية.</p></div></div>
  <div class="dialog-actions"><button class="outline" type="button" id="cancelForm">إلغاء</button><button class="primary" type="submit" id="saveProject">حفظ المشروع في اللوحة</button></div></form></dialog>
-<script src="../site-cms.js?v=client-stories-20261102"></script><script src="../controls.js?v=testimonials-20261102"></script><script src="manage-projects.js?v=gallery-import-2" defer></script>
+<script src="../site-cms.js?v=client-stories-20261102"></script><script src="../controls.js?v=testimonials-20261102"></script><script src="manage-projects.js?v=gallery-update-3" defer></script>
 </body></html>
